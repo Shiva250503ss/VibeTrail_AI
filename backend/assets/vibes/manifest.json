@@ -1,0 +1,76 @@
+{
+  "beach": [],
+  "bohemian": [],
+  "classic": [],
+  "corporate": [],
+  "formal_birthday": [],
+  "glamourous": [],
+  "modern": [],
+  "prehistoric": [],
+  "princesses": [],
+  "romantic": [],
+  "rustic": [
+    {
+      "url": "/assets/vibes/rustic/image_05_8393721.jpg",
+      "alt_text": "rustic image",
+      "description": "rustic style image"
+    },
+    {
+      "url": "/assets/vibes/rustic/image_12_28976231.jpg",
+      "alt_text": "rustic image",
+      "description": "rustic style image"
+    },
+    {
+      "url": "/assets/vibes/rustic/pexels-helloaesthe-27917044.jpg",
+      "alt_text": "rustic image",
+      "description": "rustic style image"
+    },
+    {
+      "url": "/assets/vibes/rustic/pexels-juanpphotoandvideo-1215853.jpg",
+      "alt_text": "rustic image",
+      "description": "rustic style image"
+    },
+    {
+      "url": "/assets/vibes/rustic/pexels-nicole-michalou-6062044.jpg",
+      "alt_text": "rustic image",
+      "description": "rustic style image"
+    },
+    {
+      "url": "/assets/vibes/rustic/pexels-photography-maghradze-ph-1659410-27025522.jpg",
+      "alt_text": "rustic image",
+      "description": "rustic style image"
+    },
+    {
+      "url": "/assets/vibes/rustic/pexels-ron-lach-10526114.jpg",
+      "alt_text": "rustic image",
+      "description": "rustic style image"
+    },
+    {
+      "url": "/assets/vibes/rustic/pexels-ron-lach-9578718.jpg",
+      "alt_text": "rustic image",
+      "description": "rustic style image"
+    },
+    {
+      "url": "/assets/vibes/rustic/pexels-serhattugg-13526070.jpg",
+      "alt_text": "rustic image",
+      "description": "rustic style image"
+    },
+    {
+      "url": "/assets/vibes/rustic/pexels-suedadilli-19310851.jpg",
+      "alt_text": "rustic image",
+      "description": "rustic style image"
+    },
+    {
+      "url": "/assets/vibes/rustic/pexels-tara-winstead-7666523.jpg",
+      "alt_text": "rustic image",
+      "description": "rustic style image"
+    },
+    {
+      "url": "/assets/vibes/rustic/pexels-vaan-photos-12086842.jpg",
+      "alt_text": "rustic image",
+      "description": "rustic style image"
+    }
+  ],
+  "superheroes": [],
+  "treasure_hunt": []
+}
